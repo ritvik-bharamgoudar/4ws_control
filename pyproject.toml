@@ -1,0 +1,18 @@
+[project]
+name = "4ws-control"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Ritvik Bharamgoudar", email = "ritvik.bharamgoudar@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "scipy>=1.18.1",
+    "sympy>=1.14.0",
+]
+
+[dependency-groups]
+dev = ["jupyterlab", "ipykernel"]
