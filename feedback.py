@@ -143,7 +143,7 @@ def place_multi(A, B, lambda_set):
     return F1 + e_i @ F2                             # m x n
 
 
-def ric_lqr_are(A, B, Q, R):
+def ric_lqr(A, B, Q, R):
     """Stabilizing solution X of ARE
     and LQR gain F = -R^{-1} B^T X  with u = F x"""
     X = la.solve_continuous_are(A, B, Q, R)
